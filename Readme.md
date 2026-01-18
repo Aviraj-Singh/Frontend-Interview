@@ -81,8 +81,11 @@ My solutions to common frontend-specific coding tasks.
 
 ---
 
-## 📈 Progress
-![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aviraj-Singh&show_icons=true&theme=radical)
+## 📈 Progress & Activity
+
+![Aviraj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aviraj-Singh&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Aviraj-Singh&layout=compact&theme=tokyonight)
 
 ---
 *Created and maintained by [Aviraj Singh]. Good luck with your prep!*
